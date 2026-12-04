@@ -76,6 +76,16 @@ The dashboard helps explore:
 - Subscription and revenue performance.
 - Regional contribution to subscriber metrics.
 
+## 🖥️ Dashboard Preview
+
+### Page 1 – OTT Content Overview
+
+![Netflix Dashboard Page 1](netflix1.png)
+
+### Page 2 – Subscription & Revenue Trends
+
+![Netflix Dashboard Page 2](netflix2.png)
+
 ## 📁 Repository Structure
 
 ```text
