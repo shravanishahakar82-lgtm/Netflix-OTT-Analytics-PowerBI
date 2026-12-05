@@ -86,6 +86,12 @@ The dashboard helps explore:
 
 ![Netflix Dashboard Page 2](netflix2.png)
 
+## 🎥 Dashboard Demonstration
+
+[▶ Watch the Netflix Power BI Dashboard Demo](netflix_video.mp4)
+
+Explore the interactive dashboard, filters, slicers, visualizations, and business insights.
+
 ## 📁 Repository Structure
 
 ```text
